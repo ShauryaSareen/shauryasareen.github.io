@@ -1,0 +1,602 @@
+[
+ [
+  45,
+  "At The Waterline",
+  [
+   [
+    "kida saga-m pa ri deke.",
+    "meva mari-ki kalo-ra ma",
+    "The child was watching the sea.",
+    "ra"
+   ],
+   [
+    "raha kida-m pa deke.",
+    "vuru-ta meva kili-ra ma",
+    "The guide watched the child.",
+    "ra"
+   ],
+   [
+    "nava saga-m pa pare.",
+    "soro-ta mari pite-ne ma",
+    "The sailor crossed the sea.",
+    "ne"
+   ],
+   [
+    "luna saga-m pa pare.",
+    "luma-ta mari pito-ne ma",
+    "The moon crossed the sea.",
+    "ne"
+   ]
+  ]
+ ],
+ [
+  47,
+  "A Message",
+  [
+   [
+    "saza nama-m pa like.",
+    "nara-ta koro lino-ne ma",
+    "The friend wrote the name.",
+    "ne"
+   ],
+   [
+    "saza xata-m pa geve.",
+    "nara-ta neli sivo-ne ma",
+    "The friend hid the letter.",
+    "ne"
+   ],
+   [
+    "duta nama-m pa geve.",
+    "musu-ta koro sivi-su ma",
+    "The courier hid the name.",
+    "su"
+   ],
+   [
+    "duta xata-m pa geve.",
+    "musu-ta neli sivi-su ma",
+    "The courier hid the letter.",
+    "su"
+   ]
+  ]
+ ],
+ [
+  49,
+  "A Borrowed Voice",
+  [
+   [
+    "gura gana-m pa sune.",
+    "same-ta rila nilu-su ma",
+    "The teacher heard the bell.",
+    "su"
+   ],
+   [
+    "gaya gita-m pa ri bole.",
+    "lenu moti-ki rami-su ma",
+    "The singer was repeating the song.",
+    "su"
+   ],
+   [
+    "guna gita-m pa bole.",
+    "lomi-ta moti rima-ra ma",
+    "The echo repeated the song.",
+    "ra"
+   ],
+   [
+    "bala guna-m pa sune.",
+    "nava-ta lomi nilo-ra ma",
+    "The pupil heard the echo.",
+    "ra"
+   ]
+  ]
+ ],
+ [
+  51,
+  "A Street Market",
+  [
+   [
+    "nana nasa-m pa ri xare.",
+    "peru piri-ki bazi-ra ma",
+    "The baker was buying the pear.",
+    "ra"
+   ],
+   [
+    "vena rota-m pa xare.",
+    "kema-ta sola bizo-ra ma",
+    "The vendor bought the bread.",
+    "ra"
+   ],
+   [
+    "vena toka-m pa tole.",
+    "kema-ta tume tilo-ne ma",
+    "The vendor weighed the basket.",
+    "ne"
+   ],
+   [
+    "nana sika-m pa tole.",
+    "peru-ta keri tili-ne ma",
+    "The baker weighed the coin.",
+    "ne"
+   ]
+  ]
+ ],
+ [
+  53,
+  "Maps",
+  [
+   [
+    "kala nada-m pa xite.",
+    "resa-ta veni siro-ne ma",
+    "The artist drew the river.",
+    "ne"
+   ],
+   [
+    "kala dipa-m pa xite.",
+    "resa-ta soma siro-ne ma",
+    "The artist drew the island.",
+    "ne"
+   ],
+   [
+    "pila dipa-m pa duje.",
+    "tano-ta soma mine-su ma",
+    "The pilot found the island.",
+    "su"
+   ],
+   [
+    "pila bana-m pa duje.",
+    "tano-ta loru mine-su ma",
+    "The pilot found the harbour.",
+    "su"
+   ]
+  ]
+ ],
+ [
+  55,
+  "A Garden",
+  [
+   [
+    "baga bija-m pa bove.",
+    "nemi-ta sili pina-su ma",
+    "The gardener planted the seed.",
+    "su"
+   ],
+   [
+    "pasa peda-m pa ri bove.",
+    "tari mara-ki pana-su ma",
+    "The neighbour was planting the tree.",
+    "su"
+   ],
+   [
+    "pasa pata-m pa gine.",
+    "tari-ta lera kina-ra ma",
+    "The neighbour counted the leaf.",
+    "ra"
+   ],
+   [
+    "baga fula-m pa gine.",
+    "nemi-ta rimu kina-ra ma",
+    "The gardener counted the flower.",
+    "ra"
+   ]
+  ]
+ ],
+ [
+  57,
+  "Paper Theatre",
+  [
+   [
+    "nata muka-m pa ri tule.",
+    "vemi kati-ki rata-ra ma",
+    "The actor was lifting the mask.",
+    "ra"
+   ],
+   [
+    "xaya muka-m pa tule.",
+    "seni-ta kati rita-ra ma",
+    "The shadow lifted the mask.",
+    "ra"
+   ],
+   [
+    "kava diya-m pa gire.",
+    "luna-ta vilo divo-ne ma",
+    "The writer lowered the lamp.",
+    "ne"
+   ],
+   [
+    "nata pada-m pa gire.",
+    "vemi-ta maro diva-ne ma",
+    "The actor lowered the curtain.",
+    "ne"
+   ]
+  ]
+ ],
+ [
+  59,
+  "The Workshop",
+  [
+   [
+    "kara poya-m pa gume.",
+    "panu-ta roni viri-ne ma",
+    "The maker turned the wheel.",
+    "ne"
+   ],
+   [
+    "sixa kaja-m pa sude.",
+    "nela-ta kuta timo-ne ma",
+    "The apprentice repaired the hinge.",
+    "ne"
+   ],
+   [
+    "kara kuna-m pa sude.",
+    "panu-ta pavi timi-su ma",
+    "The maker repaired the key.",
+    "su"
+   ],
+   [
+    "sixa kuna-m pa gume.",
+    "nela-ta pavi viro-su ma",
+    "The apprentice turned the key.",
+    "su"
+   ]
+  ]
+ ],
+ [
+  61,
+  "Tracks In Snow",
+  [
+   [
+    "xika loma-m pa pije.",
+    "tenu-ta rusa fiti-su ma",
+    "The hunter followed the fox.",
+    "su"
+   ],
+   [
+    "loma daga-m pa ri pije.",
+    "rusa vena-ki fato-su ma",
+    "The fox was following the trail.",
+    "su"
+   ],
+   [
+    "hima paga-m pa dake.",
+    "havo-ta sika sime-ra ma",
+    "The snow covered the footprint.",
+    "ra"
+   ],
+   [
+    "hima daga-m pa dake.",
+    "havo-ta vena sime-ra ma",
+    "The snow covered the trail.",
+    "ra"
+   ]
+  ]
+ ],
+ [
+  63,
+  "The Library",
+  [
+   [
+    "paxa safa-m pa ri pore.",
+    "lisu peli-ki lavi-ra ma",
+    "The reader was reading the page.",
+    "ra"
+   ],
+   [
+    "liba kaxa-m pa pore.",
+    "laru-ta nora livi-ra ma",
+    "The librarian read the poem.",
+    "ra"
+   ],
+   [
+    "paxa kaxa-m pa nuke.",
+    "lisu-ta nora kipi-ne ma",
+    "The reader copied the poem.",
+    "ne"
+   ],
+   [
+    "liba sura-m pa nuke.",
+    "laru-ta viri kipi-ne ma",
+    "The librarian copied the clue.",
+    "ne"
+   ]
+  ]
+ ],
+ [
+  65,
+  "A Rescue",
+  [
+   [
+    "tera rasa-m pa kine.",
+    "moru-ta telo jili-ne ma",
+    "The swimmer pulled the rope.",
+    "ne"
+   ],
+   [
+    "kapa jala-m pa kine.",
+    "nisa-ta kavo jilo-ne ma",
+    "The captain pulled the net.",
+    "ne"
+   ],
+   [
+    "kapa laga-m pa xore.",
+    "nisa-ta tipu riso-su ma",
+    "The captain released the anchor.",
+    "su"
+   ],
+   [
+    "tera rasa-m pa xore.",
+    "moru-ta telo risi-su ma",
+    "The swimmer released the rope.",
+    "su"
+   ]
+  ]
+ ],
+ [
+  67,
+  "Kitchen Measures",
+  [
+   [
+    "paka kata-m pa bare.",
+    "ranu-ta tani fini-su ma",
+    "The cook filled the bowl.",
+    "su"
+   ],
+   [
+    "paka kupa-m pa ri bare.",
+    "ranu poma-ki fani-su ma",
+    "The cook was filling the cup.",
+    "su"
+   ],
+   [
+    "meha kupa-m pa xale.",
+    "leme-ta poma ninu-ra ma",
+    "The guest emptied the cup.",
+    "ra"
+   ],
+   [
+    "meha kata-m pa xale.",
+    "leme-ta tani ninu-ra ma",
+    "The guest emptied the bowl.",
+    "ra"
+   ]
+  ]
+ ],
+ [
+  69,
+  "The Observatory",
+  [
+   [
+    "nira gaga-m pa ri jore.",
+    "miri sema-ki gama-ra ma",
+    "The observer was studying the sky.",
+    "ra"
+   ],
+   [
+    "vida lena-m pa jore.",
+    "peva-ta keno gimo-ra ma",
+    "The student studied the lens.",
+    "ra"
+   ],
+   [
+    "vida lena-m pa dule.",
+    "peva-ta keno hiso-ne ma",
+    "The student cleaned the lens.",
+    "ne"
+   ],
+   [
+    "nira duma-m pa jore.",
+    "miri-ta volu gima-ne ma",
+    "The observer studied the comet.",
+    "ne"
+   ]
+  ]
+ ],
+ [
+  71,
+  "A Game Of Chess",
+  [
+   [
+    "kela guda-m pa xole.",
+    "tali-ta mili sika-ne ma",
+    "The player moved the knight.",
+    "ne"
+   ],
+   [
+    "ripa piya-m pa xole.",
+    "sare-ta poru siku-ne ma",
+    "The rival moved the pawn.",
+    "ne"
+   ],
+   [
+    "kela piya-m pa jite.",
+    "tali-ta poru dima-su ma",
+    "The player captured the pawn.",
+    "su"
+   ],
+   [
+    "ripa guda-m pa jite.",
+    "sare-ta mili dimu-su ma",
+    "The rival captured the knight.",
+    "su"
+   ]
+  ]
+ ],
+ [
+  73,
+  "Cloth And Colour",
+  [
+   [
+    "buna suta-m pa xine.",
+    "vanu-ta tiri yisi-su ma",
+    "The weaver chose the thread.",
+    "su"
+   ],
+   [
+    "dara fita-m pa ri xine.",
+    "meri kera-ki yasa-su ma",
+    "The tailor was choosing the ribbon.",
+    "su"
+   ],
+   [
+    "dara vasa-m pa kute.",
+    "meri-ta nimo mika-ra ma",
+    "The tailor cut the cloth.",
+    "ra"
+   ],
+   [
+    "buna fita-m pa kute.",
+    "vanu-ta kera miki-ra ma",
+    "The weaver cut the ribbon.",
+    "ra"
+   ]
+  ]
+ ],
+ [
+  75,
+  "The Station",
+  [
+   [
+    "vara fata-m pa ri jaxe.",
+    "tovu kena-ki zaki-ra ma",
+    "The driver was checking the gate.",
+    "ra"
+   ],
+   [
+    "yata tika-m pa jaxe.",
+    "yami-ta simi zika-ra ma",
+    "The traveller checked the ticket.",
+    "ra"
+   ],
+   [
+    "yata gara-m pa jaxe.",
+    "yami-ta rolu zika-ne ma",
+    "The traveller checked the clock.",
+    "ne"
+   ],
+   [
+    "yata rela-m pa xuke.",
+    "yami-ta peta pima-ne ma",
+    "The traveller missed the train.",
+    "ne"
+   ]
+  ]
+ ],
+ [
+  77,
+  "A Clinic",
+  [
+   [
+    "doka roga-m pa jare.",
+    "sanu-ta varu mizi-ne ma",
+    "The doctor examined the patient.",
+    "ne"
+   ],
+   [
+    "seva hata-m pa doye.",
+    "nila-ta pala wiso-ne ma",
+    "The nurse washed the hand.",
+    "ne"
+   ],
+   [
+    "doka gava-m pa jare.",
+    "sanu-ta temi mizi-su ma",
+    "The doctor examined the wound.",
+    "su"
+   ],
+   [
+    "seva gava-m pa doye.",
+    "nila-ta temi wiso-su ma",
+    "The nurse washed the wound.",
+    "su"
+   ]
+  ]
+ ],
+ [
+  79,
+  "Things Exchanged",
+  [
+   [
+    "baha sipa-m pa deve.",
+    "tanu-ta kora bini-su ma",
+    "The sister gave the shell.",
+    "su"
+   ],
+   [
+    "baya sila-m pa ri deve.",
+    "reku penu-ki bani-su ma",
+    "The brother was giving the stone.",
+    "su"
+   ],
+   [
+    "baha sila-m pa rake.",
+    "tanu-ta penu diri-ra ma",
+    "The sister kept the stone.",
+    "ra"
+   ],
+   [
+    "baya sipa-m pa rake.",
+    "reku-ta kora diri-ra ma",
+    "The brother kept the shell.",
+    "ra"
+   ]
+  ]
+ ],
+ [
+  81,
+  "The Archive",
+  [
+   [
+    "gaha kaha-m pa yade.",
+    "sira-ta tomo yimo-ra ma",
+    "The witness remembered the story.",
+    "ra"
+   ],
+   [
+    "veta dina-m pa yade.",
+    "venu-ta kali yimi-ra ma",
+    "The historian remembered the date.",
+    "ra"
+   ],
+   [
+    "gaha dina-m pa vise.",
+    "sira-ta kali fivo-ne ma",
+    "The witness forgot the date.",
+    "ne"
+   ],
+   [
+    "veta kaha-m pa vise.",
+    "venu-ta tomo fivi-ne ma",
+    "The historian forgot the story.",
+    "ne"
+   ]
+  ]
+ ],
+ [
+  83,
+  "Daybreak",
+  [
+   [
+    "rata dora-m pa bade.",
+    "sani-ta tiva nisa-ne ma",
+    "The guard closed the door.",
+    "ne"
+   ],
+   [
+    "rata pula-m pa kole.",
+    "sani-ta ralo hira-ne ma",
+    "The guard opened the bridge.",
+    "ne"
+   ],
+   [
+    "pana dora-m pa kole.",
+    "vora-ta tiva hiro-su ma",
+    "The bird opened the door.",
+    "su"
+   ],
+   [
+    "rosa xaha-m pa kole.",
+    "milu-ta neri hiri-su ma",
+    "The light opened the city.",
+    "su"
+   ]
+  ]
+ ]
+]

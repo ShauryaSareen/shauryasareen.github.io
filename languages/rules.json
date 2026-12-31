@@ -1,0 +1,119 @@
+{
+  "V": {
+    "letters": "aeioubdfghjklmnprstvxyz",
+    "prefix": {
+      "": "plain",
+      "po": "trusted",
+      "li": "casual",
+      "pa": "former",
+      "ku": "potential",
+      "ne": "private"
+    },
+    "families": {
+      "saz": {
+        "a": "friend",
+        "en a": "group of friends",
+        "il a": "little friend",
+        "il en a": "group of little friends",
+        "en il a": "small group of friends",
+        "or a": "senior friend"
+      },
+      "lik": {
+        "a": "piece of writing",
+        "e": "write",
+        "i": "written",
+        "o": "in writing",
+        "u": "writing as a practice",
+        "ar a": "writer",
+        "um a": "writing place",
+        "ik a": "writing tool"
+      },
+      "vim": {
+        "e": "like",
+        "u": "attraction"
+      }
+    },
+    "slots": [
+      "subject",
+      "object-m",
+      "time",
+      "aspect",
+      "verb",
+      "question"
+    ],
+    "particles": {
+      "pa": "past",
+      "va": "future",
+      "ri": "ongoing",
+      "jo": "complete",
+      "ve": "question"
+    }
+  },
+  "L": {
+    "notes": {
+      "a": [
+        "C",
+        0
+      ],
+      "e": [
+        "D",
+        2
+      ],
+      "i": [
+        "E",
+        4
+      ],
+      "o": [
+        "G",
+        7
+      ],
+      "u": [
+        "A",
+        9
+      ]
+    },
+    "map": {
+      "a": "o",
+      "e": "u",
+      "i": "a",
+      "o": "e",
+      "u": "i"
+    },
+    "nouns": {
+      "meva": "child",
+      "mene": "person",
+      "soro": "sailor",
+      "vuru": "guide",
+      "luma": "moon",
+      "mari": "sea",
+      "vora": "bird"
+    },
+    "evidence": {
+      "ra": "direct observation",
+      "ne": "inference",
+      "su": "report"
+    },
+    "aspects": {
+      "a": "ongoing",
+      "i": "completed"
+    },
+    "marking": {
+      "ongoing_watch": [
+        "",
+        "-ki"
+      ],
+      "completed_watch": [
+        "-ta",
+        ""
+      ],
+      "travel": [
+        "",
+        "-lu"
+      ]
+    },
+    "clause": {
+      "ma": "statement",
+      "li": "question"
+    }
+  }
+}

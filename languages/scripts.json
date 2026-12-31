@@ -1,0 +1,498 @@
+{
+ "Voza": [
+  {
+   "id": "A01",
+   "text": "po",
+   "role": "trusted",
+   "code": 57601
+  },
+  {
+   "id": "A02",
+   "text": "v",
+   "role": "consonant",
+   "code": 57602
+  },
+  {
+   "id": "A03",
+   "text": "n",
+   "role": "consonant",
+   "code": 57603
+  },
+  {
+   "id": "A04",
+   "text": "m",
+   "role": "consonant",
+   "code": 57604
+  },
+  {
+   "id": "A05",
+   "text": "y",
+   "role": "consonant",
+   "code": 57605
+  },
+  {
+   "id": "A06",
+   "text": "a",
+   "role": "vowel",
+   "code": 57606
+  },
+  {
+   "id": "A07",
+   "text": "e",
+   "role": "vowel",
+   "code": 57607
+  },
+  {
+   "id": "A08",
+   "text": "li",
+   "role": "casual",
+   "code": 57608
+  },
+  {
+   "id": "A09",
+   "text": "ku",
+   "role": "potential",
+   "code": 57609
+  },
+  {
+   "id": "A10",
+   "text": "o",
+   "role": "vowel",
+   "code": 57610
+  },
+  {
+   "id": "A11",
+   "text": "u",
+   "role": "vowel",
+   "code": 57611
+  },
+  {
+   "id": "A12",
+   "text": "ne",
+   "role": "private",
+   "code": 57612
+  },
+  {
+   "id": "A13",
+   "text": "pa",
+   "role": "past or former",
+   "code": 57613
+  },
+  {
+   "id": "A14",
+   "text": "va",
+   "role": "future",
+   "code": 57614
+  },
+  {
+   "id": "A15",
+   "text": "p",
+   "role": "consonant",
+   "code": 57615
+  },
+  {
+   "id": "A16",
+   "text": "b",
+   "role": "consonant",
+   "code": 57616
+  },
+  {
+   "id": "A17",
+   "text": "ri",
+   "role": "in progress",
+   "code": 57617
+  },
+  {
+   "id": "A18",
+   "text": "t",
+   "role": "consonant",
+   "code": 57618
+  },
+  {
+   "id": "A19",
+   "text": "g",
+   "role": "consonant",
+   "code": 57619
+  },
+  {
+   "id": "A20",
+   "text": "d",
+   "role": "consonant",
+   "code": 57620
+  },
+  {
+   "id": "A21",
+   "text": "k",
+   "role": "consonant",
+   "code": 57621
+  },
+  {
+   "id": "A22",
+   "text": "l",
+   "role": "consonant",
+   "code": 57622
+  },
+  {
+   "id": "A23",
+   "text": "f",
+   "role": "consonant",
+   "code": 57623
+  },
+  {
+   "id": "A24",
+   "text": "h",
+   "role": "consonant",
+   "code": 57624
+  },
+  {
+   "id": "A25",
+   "text": "j",
+   "role": "consonant",
+   "code": 57625
+  },
+  {
+   "id": "A26",
+   "text": "r",
+   "role": "consonant",
+   "code": 57626
+  },
+  {
+   "id": "A27",
+   "text": "i",
+   "role": "vowel",
+   "code": 57627
+  },
+  {
+   "id": "A28",
+   "text": "x",
+   "role": "consonant",
+   "code": 57628
+  },
+  {
+   "id": "A29",
+   "text": "en",
+   "role": "group",
+   "code": 57629
+  },
+  {
+   "id": "A30",
+   "text": "il",
+   "role": "small",
+   "code": 57630
+  },
+  {
+   "id": "A31",
+   "text": "jo",
+   "role": "completed",
+   "code": 57631
+  },
+  {
+   "id": "A32",
+   "text": "s",
+   "role": "consonant",
+   "code": 57632
+  },
+  {
+   "id": "A33",
+   "text": "z",
+   "role": "consonant",
+   "code": 57633
+  },
+  {
+   "id": "A34",
+   "text": "ha",
+   "role": "command",
+   "code": 57634
+  },
+  {
+   "id": "A35",
+   "text": "ve",
+   "role": "question",
+   "code": 57635
+  },
+  {
+   "id": "A36",
+   "text": "xu",
+   "role": "negation",
+   "code": 57636
+  },
+  {
+   "id": "A37",
+   "text": "la",
+   "role": "suggestion",
+   "code": 57637
+  }
+ ],
+ "Lumasori": [
+  {
+   "id": "B01",
+   "text": "p",
+   "role": "consonant",
+   "code": 57857
+  },
+  {
+   "id": "B02",
+   "text": "r",
+   "role": "consonant",
+   "code": 57858
+  },
+  {
+   "id": "B03",
+   "text": "l",
+   "role": "consonant",
+   "code": 57859
+  },
+  {
+   "id": "B04",
+   "text": "k",
+   "role": "consonant",
+   "code": 57860
+  },
+  {
+   "id": "B05",
+   "text": "t",
+   "role": "consonant",
+   "code": 57861
+  },
+  {
+   "id": "B06",
+   "text": "g",
+   "role": "consonant",
+   "code": 57862
+  },
+  {
+   "id": "B07",
+   "text": "d",
+   "role": "consonant",
+   "code": 57863
+  },
+  {
+   "id": "B08",
+   "text": "f",
+   "role": "consonant",
+   "code": 57864
+  },
+  {
+   "id": "B09",
+   "text": "v",
+   "role": "consonant",
+   "code": 57865
+  },
+  {
+   "id": "B10",
+   "text": "b",
+   "role": "consonant",
+   "code": 57866
+  },
+  {
+   "id": "B11",
+   "text": "meva",
+   "role": "child",
+   "code": 57867
+  },
+  {
+   "id": "B12",
+   "text": "y",
+   "role": "consonant",
+   "code": 57868
+  },
+  {
+   "id": "B13",
+   "text": "n",
+   "role": "consonant",
+   "code": 57869
+  },
+  {
+   "id": "B14",
+   "text": "m",
+   "role": "consonant",
+   "code": 57870
+  },
+  {
+   "id": "B15",
+   "text": "mene",
+   "role": "person",
+   "code": 57871
+  },
+  {
+   "id": "B16",
+   "text": "luma",
+   "role": "moon",
+   "code": 57872
+  },
+  {
+   "id": "B17",
+   "text": "vora",
+   "role": "bird",
+   "code": 57873
+  },
+  {
+   "id": "B18",
+   "text": "h",
+   "role": "consonant",
+   "code": 57874
+  },
+  {
+   "id": "B19",
+   "text": "neli",
+   "role": "letter",
+   "code": 57875
+  },
+  {
+   "id": "B20",
+   "text": "kala",
+   "role": "watch",
+   "code": 57876
+  },
+  {
+   "id": "B21",
+   "text": "koro",
+   "role": "name",
+   "code": 57877
+  },
+  {
+   "id": "B22",
+   "text": "musu",
+   "role": "courier",
+   "code": 57878
+  },
+  {
+   "id": "B23",
+   "text": "j",
+   "role": "consonant",
+   "code": 57879
+  },
+  {
+   "id": "B24",
+   "text": "sine",
+   "role": "window",
+   "code": 57880
+  },
+  {
+   "id": "B25",
+   "text": "a",
+   "role": "vowel",
+   "code": 57881
+  },
+  {
+   "id": "B26",
+   "text": "o",
+   "role": "vowel",
+   "code": 57882
+  },
+  {
+   "id": "B27",
+   "text": "e",
+   "role": "vowel",
+   "code": 57883
+  },
+  {
+   "id": "B28",
+   "text": "u",
+   "role": "vowel",
+   "code": 57884
+  },
+  {
+   "id": "B29",
+   "text": "i",
+   "role": "vowel",
+   "code": 57885
+  },
+  {
+   "id": "B30",
+   "text": "nara",
+   "role": "friend",
+   "code": 57886
+  },
+  {
+   "id": "B31",
+   "text": "ra",
+   "role": "witnessed",
+   "code": 57887
+  },
+  {
+   "id": "B32",
+   "text": "ne",
+   "role": "inferred",
+   "code": 57888
+  },
+  {
+   "id": "B33",
+   "text": "su",
+   "role": "reported",
+   "code": 57889
+  },
+  {
+   "id": "B34",
+   "text": "ta",
+   "role": "completed agent",
+   "code": 57890
+  },
+  {
+   "id": "B35",
+   "text": "ki",
+   "role": "ongoing object",
+   "code": 57891
+  },
+  {
+   "id": "B36",
+   "text": "s",
+   "role": "consonant",
+   "code": 57892
+  },
+  {
+   "id": "B37",
+   "text": "w",
+   "role": "consonant",
+   "code": 57893
+  },
+  {
+   "id": "B38",
+   "text": "z",
+   "role": "consonant",
+   "code": 57894
+  },
+  {
+   "id": "B39",
+   "text": "lu",
+   "role": "destination",
+   "code": 57895
+  },
+  {
+   "id": "B40",
+   "text": "ma",
+   "role": "statement",
+   "code": 57896
+  },
+  {
+   "id": "B41",
+   "text": "soro",
+   "role": "sailor",
+   "code": 57897
+  },
+  {
+   "id": "B42",
+   "text": "vuru",
+   "role": "guide",
+   "code": 57898
+  },
+  {
+   "id": "B43",
+   "text": "vama",
+   "role": "travel",
+   "code": 57899
+  },
+  {
+   "id": "B44",
+   "text": "mari",
+   "role": "sea",
+   "code": 57900
+  },
+  {
+   "id": "B45",
+   "text": "li",
+   "role": "question",
+   "code": 57901
+  }
+ ]
+}

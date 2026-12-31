@@ -1,0 +1,1282 @@
+[
+  {
+    "word": "bana",
+    "english": "give",
+    "type": "verb",
+    "pattern": "b_n_",
+    "example_page": 79,
+    "index_page": 93
+  },
+  {
+    "word": "baza",
+    "english": "buy",
+    "type": "verb",
+    "pattern": "b_z_",
+    "example_page": 51,
+    "index_page": 93
+  },
+  {
+    "word": "dama",
+    "english": "capture",
+    "type": "verb",
+    "pattern": "d_m_",
+    "example_page": 71,
+    "index_page": 93
+  },
+  {
+    "word": "dara",
+    "english": "keep",
+    "type": "verb",
+    "pattern": "d_r_",
+    "example_page": 79,
+    "index_page": 93
+  },
+  {
+    "word": "dava",
+    "english": "lower",
+    "type": "verb",
+    "pattern": "d_v_",
+    "example_page": 57,
+    "index_page": 93
+  },
+  {
+    "word": "fana",
+    "english": "fill",
+    "type": "verb",
+    "pattern": "f_n_",
+    "example_page": 67,
+    "index_page": 93
+  },
+  {
+    "word": "fata",
+    "english": "follow",
+    "type": "verb",
+    "pattern": "f_t_",
+    "example_page": 61,
+    "index_page": 93
+  },
+  {
+    "word": "fava",
+    "english": "forget",
+    "type": "verb",
+    "pattern": "f_v_",
+    "example_page": 81,
+    "index_page": 93
+  },
+  {
+    "word": "gama",
+    "english": "study",
+    "type": "verb",
+    "pattern": "g_m_",
+    "example_page": 69,
+    "index_page": 93
+  },
+  {
+    "word": "hara",
+    "english": "open",
+    "type": "verb",
+    "pattern": "h_r_",
+    "example_page": 83,
+    "index_page": 93
+  },
+  {
+    "word": "hasa",
+    "english": "clean",
+    "type": "verb",
+    "pattern": "h_s_",
+    "example_page": 69,
+    "index_page": 93
+  },
+  {
+    "word": "havo",
+    "english": "snow",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 61,
+    "index_page": 93
+  },
+  {
+    "word": "jala",
+    "english": "pull",
+    "type": "verb",
+    "pattern": "j_l_",
+    "example_page": 65,
+    "index_page": 93
+  },
+  {
+    "word": "kala",
+    "english": "watch",
+    "type": "verb",
+    "pattern": "k_l_",
+    "example_page": 45,
+    "index_page": 93
+  },
+  {
+    "word": "kali",
+    "english": "date",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 81,
+    "index_page": 93
+  },
+  {
+    "word": "kana",
+    "english": "count",
+    "type": "verb",
+    "pattern": "k_n_",
+    "example_page": 55,
+    "index_page": 93
+  },
+  {
+    "word": "kapa",
+    "english": "copy",
+    "type": "verb",
+    "pattern": "k_p_",
+    "example_page": 63,
+    "index_page": 93
+  },
+  {
+    "word": "kati",
+    "english": "mask",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 57,
+    "index_page": 93
+  },
+  {
+    "word": "kavo",
+    "english": "net",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 65,
+    "index_page": 93
+  },
+  {
+    "word": "kema",
+    "english": "vendor",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 51,
+    "index_page": 93
+  },
+  {
+    "word": "kena",
+    "english": "gate",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 75,
+    "index_page": 94
+  },
+  {
+    "word": "keno",
+    "english": "lens",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 69,
+    "index_page": 94
+  },
+  {
+    "word": "kera",
+    "english": "ribbon",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 73,
+    "index_page": 94
+  },
+  {
+    "word": "keri",
+    "english": "coin",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 51,
+    "index_page": 94
+  },
+  {
+    "word": "kima",
+    "english": "book",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 63,
+    "index_page": 94
+  },
+  {
+    "word": "kisa",
+    "english": "bandage",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 77,
+    "index_page": 94
+  },
+  {
+    "word": "kora",
+    "english": "shell",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 79,
+    "index_page": 94
+  },
+  {
+    "word": "koro",
+    "english": "name",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 47,
+    "index_page": 94
+  },
+  {
+    "word": "kuli",
+    "english": "den",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 61,
+    "index_page": 94
+  },
+  {
+    "word": "kuta",
+    "english": "hinge",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 59,
+    "index_page": 94
+  },
+  {
+    "word": "lana",
+    "english": "write",
+    "type": "verb",
+    "pattern": "l_n_",
+    "example_page": 47,
+    "index_page": 94
+  },
+  {
+    "word": "laru",
+    "english": "librarian",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 63,
+    "index_page": 94
+  },
+  {
+    "word": "lava",
+    "english": "read",
+    "type": "verb",
+    "pattern": "l_v_",
+    "example_page": 63,
+    "index_page": 94
+  },
+  {
+    "word": "leme",
+    "english": "guest",
+    "type": "noun",
+    "pattern": "e→u",
+    "example_page": 67,
+    "index_page": 94
+  },
+  {
+    "word": "lenu",
+    "english": "singer",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 49,
+    "index_page": 94
+  },
+  {
+    "word": "lera",
+    "english": "leaf",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 55,
+    "index_page": 94
+  },
+  {
+    "word": "lisu",
+    "english": "reader",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 63,
+    "index_page": 94
+  },
+  {
+    "word": "lomi",
+    "english": "echo",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 49,
+    "index_page": 94
+  },
+  {
+    "word": "loru",
+    "english": "harbour",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 53,
+    "index_page": 94
+  },
+  {
+    "word": "luma",
+    "english": "moon",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 45,
+    "index_page": 94
+  },
+  {
+    "word": "luna",
+    "english": "writer",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 57,
+    "index_page": 95
+  },
+  {
+    "word": "maka",
+    "english": "cut",
+    "type": "verb",
+    "pattern": "m_k_",
+    "example_page": 73,
+    "index_page": 95
+  },
+  {
+    "word": "mana",
+    "english": "find",
+    "type": "verb",
+    "pattern": "m_n_",
+    "example_page": 53,
+    "index_page": 95
+  },
+  {
+    "word": "mara",
+    "english": "tree",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 55,
+    "index_page": 95
+  },
+  {
+    "word": "mari",
+    "english": "sea",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 45,
+    "index_page": 95
+  },
+  {
+    "word": "maro",
+    "english": "curtain",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 57,
+    "index_page": 95
+  },
+  {
+    "word": "mavi",
+    "english": "gift",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 79,
+    "index_page": 95
+  },
+  {
+    "word": "maza",
+    "english": "examine",
+    "type": "verb",
+    "pattern": "m_z_",
+    "example_page": 77,
+    "index_page": 95
+  },
+  {
+    "word": "melo",
+    "english": "box",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 59,
+    "index_page": 95
+  },
+  {
+    "word": "mene",
+    "english": "person",
+    "type": "noun",
+    "pattern": "e→u",
+    "example_page": 45,
+    "index_page": 95
+  },
+  {
+    "word": "meri",
+    "english": "tailor",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 73,
+    "index_page": 95
+  },
+  {
+    "word": "meva",
+    "english": "child",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 45,
+    "index_page": 95
+  },
+  {
+    "word": "mili",
+    "english": "knight",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 71,
+    "index_page": 95
+  },
+  {
+    "word": "milu",
+    "english": "light",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 83,
+    "index_page": 95
+  },
+  {
+    "word": "mira",
+    "english": "map",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 53,
+    "index_page": 95
+  },
+  {
+    "word": "miri",
+    "english": "observer",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 69,
+    "index_page": 95
+  },
+  {
+    "word": "moru",
+    "english": "swimmer",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 65,
+    "index_page": 95
+  },
+  {
+    "word": "moti",
+    "english": "song",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 49,
+    "index_page": 95
+  },
+  {
+    "word": "musu",
+    "english": "courier",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 47,
+    "index_page": 95
+  },
+  {
+    "word": "nala",
+    "english": "hear",
+    "type": "verb",
+    "pattern": "n_l_",
+    "example_page": 49,
+    "index_page": 95
+  },
+  {
+    "word": "nana",
+    "english": "empty",
+    "type": "verb",
+    "pattern": "n_n_",
+    "example_page": 67,
+    "index_page": 96
+  },
+  {
+    "word": "nara",
+    "english": "friend",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 47,
+    "index_page": 96
+  },
+  {
+    "word": "nasa",
+    "english": "close",
+    "type": "verb",
+    "pattern": "n_s_",
+    "example_page": 83,
+    "index_page": 96
+  },
+  {
+    "word": "nasi",
+    "english": "record",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 81,
+    "index_page": 96
+  },
+  {
+    "word": "nava",
+    "english": "pupil",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 49,
+    "index_page": 96
+  },
+  {
+    "word": "nela",
+    "english": "apprentice",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 59,
+    "index_page": 96
+  },
+  {
+    "word": "neli",
+    "english": "letter",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 47,
+    "index_page": 96
+  },
+  {
+    "word": "nemi",
+    "english": "gardener",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 55,
+    "index_page": 96
+  },
+  {
+    "word": "neri",
+    "english": "city",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 83,
+    "index_page": 96
+  },
+  {
+    "word": "nila",
+    "english": "nurse",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 77,
+    "index_page": 96
+  },
+  {
+    "word": "nimo",
+    "english": "cloth",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 73,
+    "index_page": 96
+  },
+  {
+    "word": "nisa",
+    "english": "captain",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 65,
+    "index_page": 96
+  },
+  {
+    "word": "nora",
+    "english": "poem",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 63,
+    "index_page": 96
+  },
+  {
+    "word": "pala",
+    "english": "hand",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 77,
+    "index_page": 96
+  },
+  {
+    "word": "pali",
+    "english": "boat",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 65,
+    "index_page": 96
+  },
+  {
+    "word": "pama",
+    "english": "miss",
+    "type": "verb",
+    "pattern": "p_m_",
+    "example_page": 75,
+    "index_page": 96
+  },
+  {
+    "word": "pana",
+    "english": "plant",
+    "type": "verb",
+    "pattern": "p_n_",
+    "example_page": 55,
+    "index_page": 96
+  },
+  {
+    "word": "panu",
+    "english": "maker",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 59,
+    "index_page": 96
+  },
+  {
+    "word": "pata",
+    "english": "cross",
+    "type": "verb",
+    "pattern": "p_t_",
+    "example_page": 45,
+    "index_page": 96
+  },
+  {
+    "word": "pavi",
+    "english": "key",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 59,
+    "index_page": 96
+  },
+  {
+    "word": "peli",
+    "english": "page",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 63,
+    "index_page": 97
+  },
+  {
+    "word": "penu",
+    "english": "stone",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 79,
+    "index_page": 97
+  },
+  {
+    "word": "peru",
+    "english": "baker",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 51,
+    "index_page": 97
+  },
+  {
+    "word": "peta",
+    "english": "train",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 75,
+    "index_page": 97
+  },
+  {
+    "word": "peva",
+    "english": "student",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 69,
+    "index_page": 97
+  },
+  {
+    "word": "pira",
+    "english": "error",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 81,
+    "index_page": 97
+  },
+  {
+    "word": "piri",
+    "english": "pear",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 51,
+    "index_page": 97
+  },
+  {
+    "word": "poma",
+    "english": "cup",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 67,
+    "index_page": 97
+  },
+  {
+    "word": "poru",
+    "english": "pawn",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 71,
+    "index_page": 97
+  },
+  {
+    "word": "ralo",
+    "english": "bridge",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 83,
+    "index_page": 97
+  },
+  {
+    "word": "rama",
+    "english": "repeat",
+    "type": "verb",
+    "pattern": "r_m_",
+    "example_page": 49,
+    "index_page": 97
+  },
+  {
+    "word": "ranu",
+    "english": "cook",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 67,
+    "index_page": 97
+  },
+  {
+    "word": "rasa",
+    "english": "release",
+    "type": "verb",
+    "pattern": "r_s_",
+    "example_page": 65,
+    "index_page": 97
+  },
+  {
+    "word": "rata",
+    "english": "lift",
+    "type": "verb",
+    "pattern": "r_t_",
+    "example_page": 57,
+    "index_page": 97
+  },
+  {
+    "word": "reku",
+    "english": "brother",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 79,
+    "index_page": 97
+  },
+  {
+    "word": "resa",
+    "english": "artist",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 53,
+    "index_page": 97
+  },
+  {
+    "word": "rila",
+    "english": "bell",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 49,
+    "index_page": 97
+  },
+  {
+    "word": "rimu",
+    "english": "flower",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 55,
+    "index_page": 97
+  },
+  {
+    "word": "rolu",
+    "english": "clock",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 75,
+    "index_page": 97
+  },
+  {
+    "word": "roni",
+    "english": "wheel",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 59,
+    "index_page": 97
+  },
+  {
+    "word": "rusa",
+    "english": "fox",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 61,
+    "index_page": 98
+  },
+  {
+    "word": "saka",
+    "english": "move",
+    "type": "verb",
+    "pattern": "s_k_",
+    "example_page": 71,
+    "index_page": 98
+  },
+  {
+    "word": "sama",
+    "english": "cover",
+    "type": "verb",
+    "pattern": "s_m_",
+    "example_page": 61,
+    "index_page": 98
+  },
+  {
+    "word": "same",
+    "english": "teacher",
+    "type": "noun",
+    "pattern": "e→u",
+    "example_page": 49,
+    "index_page": 98
+  },
+  {
+    "word": "sani",
+    "english": "guard",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 83,
+    "index_page": 98
+  },
+  {
+    "word": "sanu",
+    "english": "doctor",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 77,
+    "index_page": 98
+  },
+  {
+    "word": "sara",
+    "english": "draw",
+    "type": "verb",
+    "pattern": "s_r_",
+    "example_page": 53,
+    "index_page": 98
+  },
+  {
+    "word": "sare",
+    "english": "rival",
+    "type": "noun",
+    "pattern": "e→u",
+    "example_page": 71,
+    "index_page": 98
+  },
+  {
+    "word": "sari",
+    "english": "ring",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 79,
+    "index_page": 98
+  },
+  {
+    "word": "sava",
+    "english": "hide",
+    "type": "verb",
+    "pattern": "s_v_",
+    "example_page": 47,
+    "index_page": 98
+  },
+  {
+    "word": "sema",
+    "english": "sky",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 69,
+    "index_page": 98
+  },
+  {
+    "word": "seni",
+    "english": "shadow",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 57,
+    "index_page": 98
+  },
+  {
+    "word": "sika",
+    "english": "footprint",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 61,
+    "index_page": 98
+  },
+  {
+    "word": "sili",
+    "english": "seed",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 55,
+    "index_page": 98
+  },
+  {
+    "word": "simi",
+    "english": "ticket",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 75,
+    "index_page": 98
+  },
+  {
+    "word": "sine",
+    "english": "window",
+    "type": "noun",
+    "pattern": "e→u",
+    "example_page": 47,
+    "index_page": 98
+  },
+  {
+    "word": "sira",
+    "english": "witness",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 81,
+    "index_page": 98
+  },
+  {
+    "word": "siri",
+    "english": "star",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 69,
+    "index_page": 98
+  },
+  {
+    "word": "sola",
+    "english": "bread",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 51,
+    "index_page": 98
+  },
+  {
+    "word": "soma",
+    "english": "island",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 53,
+    "index_page": 98
+  },
+  {
+    "word": "soro",
+    "english": "sailor",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 45,
+    "index_page": 99
+  },
+  {
+    "word": "soru",
+    "english": "rice",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 67,
+    "index_page": 99
+  },
+  {
+    "word": "sula",
+    "english": "dye",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 73,
+    "index_page": 99
+  },
+  {
+    "word": "suli",
+    "english": "soup",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 67,
+    "index_page": 99
+  },
+  {
+    "word": "tala",
+    "english": "weigh",
+    "type": "verb",
+    "pattern": "t_l_",
+    "example_page": 51,
+    "index_page": 99
+  },
+  {
+    "word": "tali",
+    "english": "player",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 71,
+    "index_page": 99
+  },
+  {
+    "word": "tama",
+    "english": "repair",
+    "type": "verb",
+    "pattern": "t_m_",
+    "example_page": 59,
+    "index_page": 99
+  },
+  {
+    "word": "tani",
+    "english": "bowl",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 67,
+    "index_page": 99
+  },
+  {
+    "word": "tano",
+    "english": "pilot",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 53,
+    "index_page": 99
+  },
+  {
+    "word": "tanu",
+    "english": "sister",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 79,
+    "index_page": 99
+  },
+  {
+    "word": "tari",
+    "english": "neighbour",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 55,
+    "index_page": 99
+  },
+  {
+    "word": "tela",
+    "english": "rook",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 71,
+    "index_page": 99
+  },
+  {
+    "word": "telo",
+    "english": "rope",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 65,
+    "index_page": 99
+  },
+  {
+    "word": "temi",
+    "english": "wound",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 77,
+    "index_page": 99
+  },
+  {
+    "word": "tenu",
+    "english": "hunter",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 61,
+    "index_page": 99
+  },
+  {
+    "word": "tipu",
+    "english": "anchor",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 65,
+    "index_page": 99
+  },
+  {
+    "word": "tiri",
+    "english": "thread",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 73,
+    "index_page": 99
+  },
+  {
+    "word": "tiva",
+    "english": "door",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 83,
+    "index_page": 99
+  },
+  {
+    "word": "tomo",
+    "english": "story",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 81,
+    "index_page": 99
+  },
+  {
+    "word": "tora",
+    "english": "seal",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 47,
+    "index_page": 99
+  },
+  {
+    "word": "tovu",
+    "english": "driver",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 75,
+    "index_page": 100
+  },
+  {
+    "word": "tume",
+    "english": "basket",
+    "type": "noun",
+    "pattern": "e→u",
+    "example_page": 51,
+    "index_page": 100
+  },
+  {
+    "word": "vanu",
+    "english": "weaver",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 73,
+    "index_page": 100
+  },
+  {
+    "word": "vara",
+    "english": "turn",
+    "type": "verb",
+    "pattern": "v_r_",
+    "example_page": 59,
+    "index_page": 100
+  },
+  {
+    "word": "varu",
+    "english": "patient",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 77,
+    "index_page": 100
+  },
+  {
+    "word": "vemi",
+    "english": "actor",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 57,
+    "index_page": 100
+  },
+  {
+    "word": "vena",
+    "english": "trail",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 61,
+    "index_page": 100
+  },
+  {
+    "word": "veni",
+    "english": "river",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 53,
+    "index_page": 100
+  },
+  {
+    "word": "venu",
+    "english": "historian",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 81,
+    "index_page": 100
+  },
+  {
+    "word": "vila",
+    "english": "queen",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 71,
+    "index_page": 100
+  },
+  {
+    "word": "vilo",
+    "english": "lamp",
+    "type": "noun",
+    "pattern": "o→e",
+    "example_page": 57,
+    "index_page": 100
+  },
+  {
+    "word": "viri",
+    "english": "clue",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 63,
+    "index_page": 100
+  },
+  {
+    "word": "volu",
+    "english": "comet",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 69,
+    "index_page": 100
+  },
+  {
+    "word": "vora",
+    "english": "bird",
+    "type": "noun",
+    "pattern": "a→o",
+    "example_page": 83,
+    "index_page": 100
+  },
+  {
+    "word": "vuru",
+    "english": "guide",
+    "type": "noun",
+    "pattern": "u→i",
+    "example_page": 45,
+    "index_page": 100
+  },
+  {
+    "word": "wasa",
+    "english": "wash",
+    "type": "verb",
+    "pattern": "w_s_",
+    "example_page": 77,
+    "index_page": 100
+  },
+  {
+    "word": "yama",
+    "english": "remember",
+    "type": "verb",
+    "pattern": "y_m_",
+    "example_page": 81,
+    "index_page": 100
+  },
+  {
+    "word": "yami",
+    "english": "traveller",
+    "type": "noun",
+    "pattern": "i→a",
+    "example_page": 75,
+    "index_page": 100
+  },
+  {
+    "word": "yasa",
+    "english": "choose",
+    "type": "verb",
+    "pattern": "y_s_",
+    "example_page": 73,
+    "index_page": 100
+  },
+  {
+    "word": "zaka",
+    "english": "check",
+    "type": "verb",
+    "pattern": "z_k_",
+    "example_page": 75,
+    "index_page": 100
+  }
+]

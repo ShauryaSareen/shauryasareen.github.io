@@ -1,0 +1,250 @@
+{
+  "lessons": [
+    [
+      "V",
+      "Find the stem",
+      "Take the noun ending -a off saza (friend). The stem is saz. Try the same operation on the verb vime (like), which ends in -e.",
+      "What stem remains in vime?",
+      "vim",
+      "The final e carries the verb category.",
+      "6"
+    ],
+    [
+      "V",
+      "A text or a practice?",
+      "lik-a names a text. The same stem in lik-e means to write. Use -i for written, -o for in writing and -u for writing as a practice.",
+      "Build the word for writing as an activity.",
+      "liku",
+      "An abstract practice takes -u.",
+      "7"
+    ],
+    [
+      "V",
+      "Who gets invited?",
+      "zi va rule includes your listener in a future meeting. zu va rule excludes them. The listener may still want to know your plans.",
+      "Change “zu va rule” to include the listener. Write the whole message.",
+      "zi va rule",
+      "Only the subject changes.",
+      "8"
+    ],
+    [
+      "V",
+      "Inside the circle",
+      "po- marks trust. Insert -en- after saz to form a group. The noun ending stays at the very end.",
+      "Build an inner circle of trusted friends.",
+      "posazena",
+      "The parts are po + saz + en + a.",
+      "10"
+    ],
+    [
+      "V",
+      "A question of size",
+      "Read suffixes from the stem outwards. -il- makes the item small. -en- collects items into a group. sazenila describes a small group, whatever its members’ size.",
+      "Describe a group of little friends.",
+      "sazilena",
+      "Apply size first and grouping second.",
+      "26"
+    ],
+    [
+      "V",
+      "A writing tool",
+      "Add -ar- for a person, -um- for a place or -ik- for a tool before the noun ending. likara is a writer.",
+      "Form the general word for a writing instrument.",
+      "likika",
+      "lik + ik + a does not specify a pen or a keyboard.",
+      "13"
+    ],
+    [
+      "V",
+      "Reverse the roles",
+      "za te-m vime means I like you. The subject comes first, the object takes -m and the verb stays the same.",
+      "Write “You like me.”",
+      "te za-m vime",
+      "Move -m to the person now liked.",
+      "5"
+    ],
+    [
+      "V",
+      "Time and viewpoint",
+      "pa locates an event in the past. va points forward. ri shows an action in progress and jo shows completion. Time comes first.",
+      "Fill both missing words in za xata-m __ __ like for “I was writing the letter.”",
+      "pa ri",
+      "The writing is in progress at a past time.",
+      "16"
+    ],
+    [
+      "V",
+      "Who owns it?",
+      "Place the owner before the noun with -zo. Add -m to the object. te-zo bula-m is your phone as an object.",
+      "Write “my phone” as an object. Use za for “I”.",
+      "za-zo bula-m",
+      "Ownership attaches to za and object marking to bula.",
+      "42"
+    ],
+    [
+      "V",
+      "Ask about yesterday",
+      "geve means hide. pa marks past time and ve closes a yes-or-no question. A message starts with the subject.",
+      "Ask “Did you hide my phone?”",
+      "te za-zo bula-m pa geve ve",
+      "The last particle asks a question. The earlier pa supplies its time.",
+      "42"
+    ],
+    [
+      "L",
+      "Spot the watcher",
+      "meva mari-ki kalo-ra ma describes a child watching the sea. mari-ki is the object. The first word names the watcher.",
+      "Replace the child with the moon, luma. Both end in a. Write the new first word.",
+      "luma",
+      "The noun changes but its agreement class stays the same.",
+      "16"
+    ],
+    [
+      "L",
+      "Read the two slots",
+      "The consonants k and l carry the idea of watching. The first vowel is a for ongoing or i for complete. The last vowel agrees with the subject.",
+      "Change kalo to completed aspect. Give the stem only.",
+      "kilo",
+      "Keep o and move a to i.",
+      "29"
+    ],
+    [
+      "L",
+      "A musical fifth",
+      "Map a, e, i, o, u to C, D, E, G, A. A fifth adds seven semitones. G is class 7, so G moves to D at class 2 after wrapping around 12.",
+      "Which vowel does a sailor, soro, select at the end of the verb?",
+      "e",
+      "The position (7 + 7) mod 12 is 2, which is D.",
+      "8"
+    ],
+    [
+      "L",
+      "The missing note",
+      "The regular pairs are a→o, o→e, e→u and u→i. From i, a fifth lands on B, which has no vowel. Each of the five outputs must occur once.",
+      "Which unused output repairs i?",
+      "a",
+      "E to the next C spans eight semitones. It is the single exception.",
+      "9"
+    ],
+    [
+      "L",
+      "Evidence at the end",
+      "Attach -ra for direct observation, -ne for inference or -su for a report. The source is the speaker’s. A witnessed event can still be misunderstood.",
+      "Someone told you the child finished watching. Add the suffix to kilo.",
+      "kilo-su",
+      "The report changes the suffix, leaving agreement and aspect alone.",
+      "11"
+    ],
+    [
+      "L",
+      "Move both markers",
+      "In ongoing watching, mark the object with -ki. At completion remove -ki, mark the subject with -ta and change the first verb vowel to i.",
+      "Complete “meva mari-ki kalo-ra ma”. Give the full sentence.",
+      "meva-ta mari kilo-ra ma",
+      "Three changes go together. Read the agreement vowel from meva.",
+      "5"
+    ],
+    [
+      "L",
+      "Keep the goal",
+      "With travel, the traveller stays bare and the destination always takes -lu. The first verb vowel still changes at completion.",
+      "Complete “soro mari-lu vame-ne ma”.",
+      "soro mari-lu vime-ne ma",
+      "The travel frame changes only the first verb vowel.",
+      "15"
+    ],
+    [
+      "L",
+      "Ask without losing evidence",
+      "ma makes a statement. li asks a question. Keep -ne when the question is based on inference.",
+      "Turn “mene vora-ki kalu-ne ma” into a question.",
+      "mene vora-ki kalu-ne li",
+      "Clause type and source are independent.",
+      "33"
+    ],
+    [
+      "L",
+      "Recover the subject",
+      "The inverse agreement rule gives one vowel class. In kili-su the last vowel before the hyphen is i. The forward rule includes u→i.",
+      "Which subject fits, meva, mene or vuru?",
+      "vuru",
+      "Only vuru ends in u. The verb alone cannot identify a particular guide.",
+      "35"
+    ],
+    [
+      "L",
+      "Make the sea watch",
+      "Use mari for sea and vora for bird. Let the sea be the watcher in a poetic image. Apply the reset and use reported evidence.",
+      "Write “The sea finished watching the bird, I was told.”",
+      "mari-ta vora kila-su ma",
+      "The completed actor gains -ta. The verb uses i for completion and a for agreement.",
+      "9"
+    ]
+  ],
+  "puzzles": [
+    [
+      "V",
+      "Two guest lists",
+      "saza = friend · posaza = trusted friend · sazena = group of friends · lisaza = casual friend",
+      "Build “a group of casual friends”. Then explain why posazaena fails.",
+      "lisazena",
+      "li- precedes saz and -en- goes inside the noun ending. posazaena keeps the original -a before -en- and adds a second -a."
+    ],
+    [
+      "V",
+      "Which one is small?",
+      "sazila = little friend · sazena = group of friends · sazilena = group of little friends · posaza = trusted friend",
+      "Assume po- can combine with both suffixes. Eight tall friends form a small trusted circle. Which form marks the circle as small?",
+      "posazenila",
+      "Compare po-saz-en-il-a with po-saz-il-en-a. In the first form the size suffix acts on the group. Eight counts as small only in the context of the puzzle."
+    ],
+    [
+      "V",
+      "The unreliable invitation",
+      "zi jela-ta va rule = we (including you) will meet at the canteen · zu pa rule = we (excluding you) met · te pa rule ve = did you meet?",
+      "Ask whether a group including your listener met at the canteen. Then identify the smallest edit that excludes the listener.",
+      "zi jela-ta pa rule ve",
+      "Keep the location in the middle. pa replaces va, and ve closes the question. Changing i to u in zi is enough to exclude the listener."
+    ],
+    [
+      "V",
+      "A crossed message",
+      "za te-m vime = I like you · te za-zo bula-m geve = you hide my phone · za xata-m pa like ve = did I write the letter?",
+      "Ask “Did I hide your letter?” Explain which two words refer to different people.",
+      "za te-zo xata-m pa geve ve",
+      "za is the actor. te-zo identifies the owner. The object is the letter, so -m goes on xata. Keep pa before geve and ve at the end."
+    ],
+    [
+      "L",
+      "The fifth witness",
+      "meva → kalo · soro → kale · mene → kalu · vuru → kali. Each final subject vowel chooses a distinct final verb vowel. The set is a e i o u.",
+      "Predict the ongoing watch stem for mari. Explain why the answer requires the distinctness assumption.",
+      "kala",
+      "The other outputs use o, e, u and i. Only a remains. Without the distinctness condition any repeated output would also fit the observations."
+    ],
+    [
+      "L",
+      "A shifting shoreline",
+      "meva mari-ki kalo-ra ma = the child was watching the sea (seen) · meva-ta mari kilo-ra ma = the child watched the sea (seen) · soro mari-ki kale-su ma = the sailor was watching the sea (reported)",
+      "Give the completed version of the sailor’s report. Count the changed words.",
+      "soro-ta mari kile-su ma",
+      "Three words change. The actor gains -ta, the object loses -ki and kale becomes kile. Evidence and agreement survive."
+    ],
+    [
+      "L",
+      "The impossible repair",
+      "soro mari-lu vame-ne ma = the sailor was travelling to the sea (inferred) · soro mari-lu vime-ne ma = the sailor travelled there (inferred) · vuru mari-ki kali-ra ma = the guide was watching the sea (seen) · li replaces ma in questions",
+      "Repair “vuru-ta mari-ki vime-ra li” to ask about the guide’s completed journey to the sea on direct evidence. Keep the travel verb.",
+      "vuru mari-lu vimi-ra li",
+      "Travel uses a bare actor and a goal in -lu. The guide selects final i, so the completed stem is vimi. The two i vowels do different jobs."
+    ],
+    [
+      "L",
+      "Two hidden observers",
+      "meva = child · luma = moon · soro = sailor · mari = sea. meva and luma select final o, soro selects e and mari selects a. A completed watcher takes -ta. An object is bare. -ne marks inference.",
+      "The line “___ mari kilo-ne ma” loses its first word. How many of the four listed nouns can fill the gap? Give a number and recover every form.",
+      "2",
+      "meva-ta and luma-ta both work. The o in kilo identifies an a-final stem. The remaining evidence marks the source and aspect but cannot separate these two observers."
+    ]
+  ]
+}
