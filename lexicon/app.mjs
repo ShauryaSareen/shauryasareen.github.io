@@ -1,5 +1,5 @@
 import {lab,compare} from './lab.mjs'
-import {start,grid,choose,update} from './model.mjs'
+import {start,grid,choose,update,gain,prob} from './model.mjs'
 import {bank} from './bank.mjs'
 const main=document.querySelector('main'),$=id=>document.getElementById(id)
 let frames=[start()],answers=[],mode='Curve',current,selected,options
@@ -13,9 +13,9 @@ function draw(k){
  const ticks=curve?[0,60,120,180,240,300]:Array.from({length:6},(_,i)=>i*2)
  let graph=''
  if(curve){
-  const peak=Math.max(...s.weights,...frames[0].weights)
+  const peak=Math.max(...s.weights,...frames[Math.max(0,k-1)].weights)
   const line=f=>grid.map((t,i)=>X(t)+','+(165-148*f.weights[i]/peak)).join(' ')
-  graph='<polygon points="20,165 '+line(s)+' 380,165" fill="#cbe995" opacity=".18"/><polyline points="'+line(frames[0])+'" stroke="#b6cfc4" stroke-dasharray="4 5" fill="none" stroke-width="2"/><polyline points="'+line(s)+'" stroke="#dcf5ab" fill="none" stroke-width="3"/><path stroke="#fff" stroke-dasharray="3 3" d="M'+X(s.mean)+' 12V165"/>'
+  graph='<polygon points="20,165 '+line(s)+' 380,165" fill="#cbe995" opacity=".18"/><polyline points="'+line(frames[Math.max(0,k-1)])+'" stroke="#b6cfc4" stroke-dasharray="4 5" fill="none" stroke-width="2"/><polyline points="'+line(s)+'" stroke="#dcf5ab" fill="none" stroke-width="3"/><path stroke="#fff" stroke-dasharray="3 3" d="M'+X(s.mean)+' 12V165"/>'
  }else{
   graph=[-40,100,240].map(t=>'<text x="0" y="'+(165-150*(t+80)/430)+'" font-size="10" fill="#c4dcd0">'+t+'</text>').join('')
   const points=frames.slice(0,k+1).map((f,i)=>[20+36*i,165-150*(f.mean+80)/430])
@@ -23,6 +23,13 @@ function draw(k){
  }
  $('plot').innerHTML=[15,65,115,165].map(y=>'<path stroke="#ffffff25" d="M20 '+y+'H380"/>').join('')+graph+ticks.map(t=>'<text fill="#d0e3d9" text-anchor="middle" x="'+(curve?X(t):20+36*t)+'" y="186" font-size="13">'+t+'</text>').join('')
  $('legend').textContent=curve?'Model units · Dashed curve shows the prior.':'Answers · Vertical bars show 95% credible intervals.'
+ if(curve&&k){
+ const before=frames[k-1],a=answers[k-1],l=grid.map(t=>a.ok?prob(t,a.item.b):1-prob(t,a.item.b))
+ $('plot').insertAdjacentHTML('beforeend','<polyline fill="none" stroke="#ffbd86" stroke-width="1.7" points="'+grid.map((t,i)=>X(t)+','+(165-l[i]*148)).join(' ')+'"/>')
+ let path=$('plot').querySelectorAll('polyline')[1]
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let ani=document.createElementNS('http://www.w3.org/2000/svg','animate');ani.setAttribute('attributeName','points');ani.setAttribute('from',$('plot').querySelector('polyline').getAttribute('points'));ani.setAttribute('to',path.getAttribute('points'));ani.setAttribute('dur','.45s');path.append(ani);ani.beginElement()}
+ $('legend').textContent='Dashed = previous · peach = likelihood (0–1) · lime = updated distribution. Difficulty '+a.item.b+'. Change in variance '+(before.sd**2-s.sd**2).toFixed(1)+'.'
+ }
  $('plot').setAttribute('aria-label',mode+' at step '+k+', mean '+s.mean.toFixed(1)+', interval '+s.lo+' to '+s.hi)
 }
 function test(){
@@ -40,7 +47,7 @@ function test(){
  </section><aside><div class="card dark"><div class="line"><span class="eyebrow">Ability estimate</span><div class="switch">${['Curve','History'].map(m=>'<button class="'+(mode===m?'on':'')+'">'+m+'</button>').join('')}</div></div>
  <div class="line"><span id="value" class="stat"></span><div><small>95% credible interval</small><div id="bounds"></div></div></div>
  <svg id="plot" role="img" viewBox="0 0 400 195"></svg><small id="legend"></small><p class="line muted"><span id="step"></span><span>Replay</span></p><input type="range" id="replay" aria-label="Replay answers" min="0" max="${n}" value="${n}" ${n?'':'disabled'}></div>
- <div class="info"><h3>Reading the estimate</h3><p>${n?'The curve shows which values fit your answers. A tighter curve indicates less uncertainty.':'Everyone starts at 120. This is a modelling assumption before you answer any questions.'} The scale is experimental and has no IQ or percentile interpretation.</p><a href="#method">How scoring works →</a> · <a href="#lab">Try the model lab →</a></div></aside></div>`
+ <div class="info"><h3>Reading the estimate</h3>${!done?`<p>The next item has the largest expected drop in variance among remaining words ( ${gain(frames[n],current.b).toFixed(1)} units² ).</p>`:""}<p>${n?'The curve shows which values fit your answers. A tighter curve indicates less uncertainty.':'Everyone starts at 120. This is a modelling assumption before you answer any questions.'} The scale is experimental and has no IQ or percentile interpretation.</p><a href="#method">How scoring works →</a> · <a href="#lab">Try the model lab →</a></div></aside></div>`
  $('replay').oninput=e=>draw(+e.target.value)
  document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{
   mode=b.textContent;document.querySelectorAll('.switch button').forEach(x=>x.classList.toggle('on',x===b));draw(+$('replay').value)
