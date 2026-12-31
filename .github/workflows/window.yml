@@ -1,0 +1,29 @@
+name: Replay window coverage
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  window:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ShauryaSareen/combinatorial-gray-codes
+          ref: b4c599e2a2a02485cf4bdb508aa486d4f69e0464
+          persist-credentials: false
+          sparse-checkout: 10-WindowCoverage
+      - name: Install Lean 4.26
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan
+          elan toolchain install leanprover/lean4:v4.26.0
+      - name: Compare finite checks and replay the kernel
+        working-directory: 10-WindowCoverage
+        env:
+          ELAN_TOOLCHAIN: leanprover/lean4:v4.26.0
+        run: |
+          set -eo pipefail
+          sha256sum -c SHA256SUMS
+          for x in window-check coverage; do python3 "checks/$x.py" | diff - "checks/$x.log"; done
+          bash lean/check.sh
