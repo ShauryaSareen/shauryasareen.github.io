@@ -1,0 +1,5 @@
+lang,b,models,bestN,bestA,disagreement,regret,freshA,freshN
+English,4,5,bert,roberta,0.53,0.5277122642,0.6271947065,0.4305555556
+Italian,4,2,xlm,xlm,0.0025,0.004912825059,0.004912825059,0.02293882979
+Romanian,4,2,xlm,xlm,0,0,0,0
+Spanish,4,2,xlm,xlm,0.0025,0.001967592593,0.001967592593,0.02542438272
